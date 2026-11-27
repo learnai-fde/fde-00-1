@@ -2,7 +2,7 @@
 
 Reference repository for **Module 00.1** on [LearnAI.dev](https://learnai.dev).
 
-## What's Inside
+## What’s Inside
 
 - `line_check.py` — CLI utility that counts non-empty UTF-8/UTF-8-BOM lines in a file, separates `stdout` from `stderr`, enforces `MAX_LINES_WARN` without failing on warnings, and returns honest exit codes (`0`, `1`, `2`).
 - `.env.example` — Example environment configuration (`MAX_LINES_WARN=1000`).
